@@ -9,7 +9,7 @@ const projects = [
     category: "Arquitectura",
     location: "Mendoza, Argentina",
     image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=85&w=1200&auto=format&fit=crop",
+      "/img/project1.jpeg",
     description:
       "Espacios concebidos desde la relación entre arquitectura, materialidad y entorno. Una búsqueda de equilibrio entre funcionalidad e identidad.",
     number: "01",
@@ -20,7 +20,7 @@ const projects = [
     category: "Paisajismo",
     location: "Mendoza, Argentina",
     image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=85&w=1200&auto=format&fit=crop",
+       "/img/project2.png",
     description:
       "El paisaje como parte de la experiencia arquitectónica. Vegetación, recorridos y espacios exteriores pensados en diálogo con el entorno.",
     number: "02",
@@ -31,7 +31,7 @@ const projects = [
     category: "Iluminación",
     location: "Mendoza, Argentina",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=85&w=1200&auto=format&fit=crop",
+       "/img/project4.jpeg",
     description:
       "La luz transforma la percepción de los espacios, destaca sus texturas y construye distintas atmósferas a lo largo del día.",
     number: "03",
@@ -42,7 +42,7 @@ const projects = [
     category: "Interiorismo",
     location: "Mendoza, Argentina",
     image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=85&w=1200&auto=format&fit=crop",
+       "/img/project3.jpeg",
     description:
       "Interiores que integran materialidad, mobiliario y luz para crear ambientes funcionales, sensibles y con identidad propia.",
     number: "04",
@@ -53,7 +53,7 @@ const projects = [
     category: "Arquitectura",
     location: "Mendoza, Argentina",
     image:
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=85&w=1200&auto=format&fit=crop",
+       "/img/project5.png",
     description:
       "Una exploración de formas, texturas y materiales para construir espacios que dialogan con su contexto.",
     number: "05",
@@ -64,7 +64,7 @@ const projects = [
     category: "Paisajismo",
     location: "Mendoza, Argentina",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=85&w=1200&auto=format&fit=crop",
+       "/img/project6.jpeg",
     description:
       "La continuidad entre interior y exterior permite ampliar la experiencia de habitar y conectar la arquitectura con la naturaleza.",
     number: "06",

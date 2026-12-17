@@ -9,15 +9,15 @@ const testimonials = [
     author: "Cliente particular",
     project: "Proyecto residencial",
     image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=85&w=1400&auto=format&fit=crop",
+      "/img/testimonials1.png",
   },
   {
     quote:
-      "Logramos transformar nuestras ideas en un espacio con identidad propia, donde cada elemento encuentra su lugar y tiene sentido.",
+      "Excelente profesional. Destacamos su compromiso, creatividad y atención a cada detalle. Supo interpretar nuestras necesidades y convertirlas en un proyecto hermoso y funcional. ¡Muy conformes con su trabajo!",
     author: "Cliente particular",
     project: "Diseño de interiores",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=85&w=1400&auto=format&fit=crop",
+      "/img/testimonials2.jpeg",
   },
   {
     quote:
@@ -25,7 +25,7 @@ const testimonials = [
     author: "Cliente particular",
     project: "Proyecto de arquitectura",
     image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=85&w=1400&auto=format&fit=crop",
+      "/img/testimonials3.png",
   },
 ];
 

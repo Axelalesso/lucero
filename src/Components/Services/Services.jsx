@@ -9,7 +9,7 @@ const services = [
     description:
       "Proyectamos espacios que combinan funcionalidad, estética y sensibilidad. Cada obra nace de comprender el entorno y las necesidades de quienes la habitan.",
     image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=90&w=1800&auto=format&fit=crop",
+      "/img/img5.png",
     details: "PROYECTOS · DISEÑO RESIDENCIAL",
   },
   {
@@ -19,7 +19,7 @@ const services = [
     description:
       "Diseñamos interiores que expresan personalidad. Trabajamos con materiales, texturas, mobiliario y objetos para crear ambientes únicos.",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=90&w=1800&auto=format&fit=crop",
+      "/img/img6.png",
     details: "INTERIORES · AMBIENTACIÓN",
   },
   {
@@ -29,7 +29,7 @@ const services = [
     description:
       "Concebimos el paisaje como una extensión de la arquitectura. Diseñamos espacios exteriores que dialogan con la naturaleza y su entorno.",
     image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=90&w=1800&auto=format&fit=crop",
+      "/img/img7.png",
     details: "JARDINES · ESPACIOS EXTERIORES",
   },
   {
@@ -39,7 +39,7 @@ const services = [
     description:
       "Exploramos la luz como un elemento capaz de transformar la percepción de los espacios y crear atmósferas llenas de carácter.",
     image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=90&w=1800&auto=format&fit=crop",
+      "/img/img8.png",
     details: "DISEÑO LUMÍNICO · ATMÓSFERAS",
   },
   {
@@ -49,7 +49,7 @@ const services = [
     description:
       "Integramos arte, objetos y piezas especiales que aportan identidad y personalidad. Una búsqueda creativa entre lo funcional y lo expresivo.",
     image:
-      "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?q=90&w=1800&auto=format&fit=crop",
+      "/img/img9.png",
     details: "OBJETOS · ARTE · DISEÑO",
   },
 ];

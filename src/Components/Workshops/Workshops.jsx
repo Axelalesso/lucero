@@ -10,7 +10,7 @@ const workshops = [
     description:
       "Descubrir cómo la luz transforma los espacios y crea nuevas sensaciones.",
     image:
-      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=85&w=1000&auto=format&fit=crop",
+       "/img/workshop1.png",
   },
   {
     number: "02",
@@ -19,7 +19,7 @@ const workshops = [
     description:
       "Naturaleza, diseño y creatividad para conectar con los espacios exteriores.",
     image:
-      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=85&w=1000&auto=format&fit=crop",
+      "/img/workshop2.png",
   },
   {
     number: "03",
@@ -28,7 +28,7 @@ const workshops = [
     description:
       "Experimentar con materiales, colores y técnicas para dar vida a nuevas ideas.",
     image:
-      "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?q=85&w=1000&auto=format&fit=crop",
+      "/img/workshop3.jpeg",
   },
 ];
 

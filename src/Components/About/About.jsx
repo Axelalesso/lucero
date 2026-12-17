@@ -8,8 +8,8 @@ const areas = [
     title: "Arquitectura",
     description:
       "Creamos espacios con identidad, funcionalidad y sensibilidad estética. Cada proyecto nace de comprender las necesidades de quienes lo habitan.",
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=85&w=1600&auto=format&fit=crop",
+    image: 
+      "/img/img2.jpeg",
     imageAlt: "Arquitectura residencial contemporánea",
   },
   {
@@ -19,7 +19,7 @@ const areas = [
     description:
       "Integramos naturaleza y arquitectura para crear paisajes que dialogan con su entorno y transforman la experiencia de habitar.",
     image:
-      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=85&w=1600&auto=format&fit=crop",
+     "/img/img1.jpeg",
     imageAlt: "Espacio exterior integrado con naturaleza",
   },
   {
@@ -29,7 +29,7 @@ const areas = [
     description:
       "Exploramos la luz como elemento esencial del espacio. Diseñamos atmósferas que generan sensaciones y resaltan cada detalle.",
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=85&w=1600&auto=format&fit=crop",
+      "/img/img4.jpeg",
     imageAlt: "Interior con iluminación arquitectónica",
   },
   {
@@ -39,7 +39,7 @@ const areas = [
     description:
       "Incorporamos arte, objetos y piezas especiales que aportan personalidad y construyen una identidad propia en cada ambiente.",
     image:
-      "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?q=85&w=1600&auto=format&fit=crop",
+      "/img/img3.png",
     imageAlt: "Interiorismo y objetos de diseño",
   },
 ];

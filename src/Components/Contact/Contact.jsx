@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import {
   FaInstagram,
@@ -6,6 +5,8 @@ import {
   FaArrowRight,
 } from "react-icons/fa";
 import "./Contact.css";
+
+const WEB3FORMS_ACCESS_KEY = "36c630ce-557b-4e0d-93aa-fe8664986333";
 
 function Contact() {
   const [form, setForm] = useState({
@@ -19,7 +20,6 @@ function Contact() {
   const [submitting, setSubmitting] = useState(false);
   const [status, setStatus] = useState("");
 
-  // Actualizar campos
   const handleChange = (e) => {
     const { name, value } = e.target;
 
@@ -33,23 +33,38 @@ function Contact() {
     }
   };
 
-  // Enviar consulta
   const handleSubmit = async (e) => {
     e.preventDefault();
 
     if (submitting) return;
 
+    // Protección honeypot contra spam
+    if (form.website) return;
+
     setSubmitting(true);
     setStatus("");
 
     try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(form),
-      });
+      const response = await fetch(
+        "https://api.web3forms.com/submit",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_ACCESS_KEY,
+            subject: `Nueva consulta web: ${form.project}`,
+            from_name: "Lucero Estudio de Arquitectura",
+            name: form.name,
+            email: form.email,
+            project: form.project,
+            message: form.message,
+            botcheck: form.website,
+          }),
+        }
+      );
 
       const result = await response.json();
 
@@ -68,6 +83,7 @@ function Contact() {
         message: "",
         website: "",
       });
+
     } catch (error) {
       console.error("Error al enviar el formulario:", error);
       setStatus("error");
@@ -184,14 +200,12 @@ function Contact() {
 
             {/* CAMPO ANTI-SPAM */}
             <input
-              type="text"
-              name="website"
-              value={form.website}
-              onChange={handleChange}
+              type="checkbox"
+              name="botcheck"
+              className="hidden"
+              style={{ display: "none" }}
               tabIndex="-1"
               autoComplete="off"
-              aria-hidden="true"
-              className="contact__honeypot"
             />
 
             {/* NOMBRE */}
@@ -288,7 +302,7 @@ function Contact() {
 
           </form>
 
-          {/* ESTADOS DEL FORMULARIO */}
+          {/* ESTADOS */}
           {status === "success" && (
             <div
               className="contact__success"
@@ -353,4 +367,3 @@ function Contact() {
 }
 
 export default Contact;
-
